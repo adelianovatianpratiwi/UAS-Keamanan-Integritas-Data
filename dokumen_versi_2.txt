@@ -1,0 +1,8 @@
+Dokumen Proyek Kelompok 6
+
+Ini adalah dokumen awal untuk pengujian blockchain versi dokumen.
+
+Status: Telah direvisi
+Versi: 2
+
+Penambahan: Dokumen telah mengalami revisi pertama.

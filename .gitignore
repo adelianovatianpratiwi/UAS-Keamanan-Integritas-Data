@@ -1,0 +1,16 @@
+# Kunci privat dan rahasia
+kunci_privat.pem
+*.pem
+!uas_kid/kunci_publik_Kelompok_6.pem
+
+# File hasil enkripsi dan paket
+*.enc
+*.paket
+
+# File tanda tangan hasil pengujian
+*.sig
+
+# Lingkungan Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
