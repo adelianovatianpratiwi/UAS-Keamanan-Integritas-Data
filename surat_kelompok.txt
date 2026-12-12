@@ -1,6 +1,0 @@
-SURAT PERNYATAAN KELOMPOK
-UAS KEAMANAN DAN INTEGRITAS DATA
-
-Kami merupakan kelompok mahasiswa S-1 Sains Data Universitas Negeri Surabaya yang sedang mengerjakan proyek UAS Keamanan dan Integritas Data.
-
-Dokumen ini dibuat sebagai salah satu file uji untuk penerapan hash SHA-256, enkripsi AES-GCM, dan tanda tangan digital Ed25519.
